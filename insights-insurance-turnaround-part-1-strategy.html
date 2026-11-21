@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>From run-off to relaunch: strategy (Part 1 of 7) – Paolo Vizioli</title>
+<meta name="description" content="Strategy theory in practice: economic value for owners, analysis, formulation and implementation, market attractiveness, competitive advantage, resources and competences, and SWOT, applied to relaunching a Danish non-life insurer from run-off.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="From run-off to relaunch: strategy (Part 1 of 7) – Paolo Vizioli">
+<meta property="og:description" content="Strategy theory in practice: economic value for owners, analysis, formulation and implementation, market attractiveness, competitive advantage, resources and competences, and SWOT, applied to relaunching a Danish non-life insurer from run-off.">
+<meta property="og:url" content="https://paolovizioli.github.io/insights-insurance-turnaround-part-1-strategy.html">
+<meta property="og:image" content="https://paolovizioli.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: crimson masthead band with monogram, then one ivory reading column of short sections; experience as a dated timeline. */
+:root{
+  --crimson:#8E1F2F; --crimson-deep:#5E1220; --gold:#F0BC42; --gold-ink:#8A6418;
+  --bg:#FBF6EC; --surface:#FFFFFF; --fg:#2A1E1C; --muted:#6B5853; --line:#E6DACB;
+  --band:#8E1F2F; --band-fg:#FBF6EC; --chip:#F4EADB;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --step-0:1.0625rem; --step-1:1.25rem; --step-2:1.6rem; --step-3:clamp(2rem,6vw,3.1rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1A1112; --surface:#241718; --fg:#F3EADD; --muted:#BFAEA6; --line:#3A2829;
+  --band:#5E1220; --band-fg:#FBF6EC; --chip:#2E1D1F; --gold-ink:#F0BC42; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1A1112; --surface:#241718; --fg:#F3EADD; --muted:#BFAEA6; --line:#3A2829;
+  --band:#5E1220; --band-fg:#FBF6EC; --chip:#2E1D1F; --gold-ink:#F0BC42; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--step-0)/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.wrap{max-width:60rem;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+
+/* Masthead */
+.band{background:var(--band);color:var(--band-fg);border-bottom:4px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.9rem;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--display);font-weight:600;letter-spacing:.12em;font-size:.95rem}
+.mark svg{width:34px;height:34px;flex:none}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+nav ul a{text-decoration:none;opacity:.85}
+nav ul a:hover{opacity:1;color:var(--gold)}
+
+.hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:2.2rem;align-items:center;padding-block:2.6rem 3rem}
+.portrait{width:168px;height:168px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;background:var(--crimson-deep);overflow:hidden}
+.portrait span{font-family:var(--display);font-weight:700;font-size:3.6rem;color:var(--gold);letter-spacing:.04em}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-family:var(--display);font-weight:600;font-size:var(--step-3);line-height:1.1;margin:0 0 .35rem;letter-spacing:.04em;text-wrap:balance}
+.role{font-size:var(--step-1);margin:0 0 .9rem;color:var(--gold)}
+.creds{font-size:.95rem;letter-spacing:.04em;margin:0 0 1.4rem;opacity:.92}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.1rem;border-radius:3px;font-weight:600;text-decoration:none;font-size:.95rem;border:1px solid var(--gold);cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--gold);color:#2A1E1C}
+.btn.ghost{background:transparent;color:var(--band-fg)}
+.btn:hover{filter:brightness(1.08)}
+
+/* Sections */
+main section{padding-block:2.8rem;border-bottom:1px solid var(--line)}
+main section:last-child{border-bottom:0}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;margin:0 0 .4rem}
+h2{font-family:var(--display);font-weight:600;font-size:var(--step-2);margin:0 0 1.2rem;letter-spacing:.03em;text-wrap:balance}
+.lead{max-width:65ch}
+.lead p{margin:0 0 1rem}
+
+.regimes{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;padding:0;list-style:none}
+.regimes li{background:var(--chip);border:1px solid var(--line);padding:.25rem .7rem;border-radius:2px;font-size:.88rem;font-weight:600}
+.regimes-label{font-size:.85rem;color:var(--muted);margin:1.6rem 0 0}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.tile{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--crimson);padding:1.1rem 1.15rem 1.2rem;min-width:0}
+.tile h3{font-family:var(--display);font-size:1.02rem;margin:0 0 .5rem;letter-spacing:.04em}
+.tile p{margin:0;font-size:.97rem;color:var(--muted)}
+
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.7rem 1.5rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--crimson)}
+.timeline li.now::before{background:var(--gold);border-color:var(--gold)}
+.when{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.timeline h3{font-size:1.08rem;margin:.1rem 0 .1rem;font-weight:700}
+.timeline .org{color:var(--gold-ink);font-weight:600}
+.timeline p{margin:.35rem 0 0;max-width:65ch;color:var(--fg)}
+.timeline ul{margin:.4rem 0 0;padding-left:1.1rem;max-width:65ch}
+.timeline ul li{padding:0 0 .25rem}
+.timeline ul li::before{display:none}
+
+.quals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem 2rem;list-style:none;margin:0;padding:0}
+.quals li{padding:.75rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;min-width:0}
+.quals b{font-weight:700}
+.quals .yr{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.quals small{display:block;color:var(--muted);font-size:.88rem}
+
+.contact-box{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem}
+.email{font-weight:700;font-size:var(--step-1);user-select:all;word-break:break-all}
+.copy{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.note{color:var(--muted);font-size:.95rem;margin:.9rem 0 0;max-width:65ch}
+
+footer{background:var(--band);color:var(--band-fg);font-size:.85rem}
+footer .wrap{padding-block:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;opacity:.9}
+
+@media (max-width:760px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quals{grid-template-columns:1fr}
+}
+@media (max-width:540px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.4rem;padding-block:2rem 2.4rem}
+  .portrait{width:120px;height:120px}
+  .portrait span{font-size:2.6rem}
+  .grid{grid-template-columns:1fr}
+  nav ul{gap:.8rem;font-size:.8rem}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* Case studies */
+.page-head .wrap{padding-block:2.2rem 2.6rem}
+.page-head h1{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,5vw,2.6rem);margin:0 0 .6rem;letter-spacing:.04em}
+.page-head p{margin:0;max-width:65ch;opacity:.92}
+.cases{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.2rem}
+.case{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--crimson);padding:1.3rem 1.4rem 1.2rem}
+.case-meta{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.85rem;color:var(--muted);margin:0 0 .3rem}
+.case-meta .org{color:var(--gold-ink);font-weight:700;letter-spacing:.02em}
+.case h2{font-family:var(--display);font-size:1.2rem;margin:0 0 1rem;letter-spacing:.03em}
+.case-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.case-body div{min-width:0}
+.case-body h3{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin:0 0 .35rem;font-weight:700}
+.case-body p{margin:0;font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:1rem 0 0;padding:0}
+.tags li{background:var(--chip);border:1px solid var(--line);font-size:.8rem;padding:.15rem .55rem;border-radius:2px}
+.note-line{color:var(--muted);font-size:.95rem;margin:1.6rem 0 0;max-width:65ch}
+@media (max-width:760px){.case-body{grid-template-columns:1fr;gap:.9rem}}
+
+/* Insights */
+.articles{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--crimson);padding:1.3rem 1.4rem 1.2rem}
+.card .meta{font-size:.85rem;color:var(--muted);margin:0 0 .3rem}
+.card h2{font-family:var(--display);font-size:1.2rem;margin:0 0 .6rem;letter-spacing:.03em}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{color:var(--crimson)}
+.card p{margin:0;max-width:65ch}
+.more{display:inline-block;margin-top:.8rem;font-weight:600;color:var(--gold-ink)}
+article.post{max-width:68ch}
+article.post h2{font-size:1.25rem;margin:2rem 0 .8rem}
+article.post p{margin:0 0 1rem}
+article.post ul{margin:0 0 1.2rem;padding-left:1.2rem}
+article.post li{margin:0 0 .45rem}
+.byline{font-size:.9rem;opacity:.9;margin:.4rem 0 0}
+.back{display:inline-block;margin-top:1.6rem;font-weight:600;color:var(--gold-ink)}
+article.post h3{font-size:1.05rem;margin:1.6rem 0 .6rem;font-weight:700;color:var(--gold-ink)}
+article.post ol{margin:0 0 1.2rem;padding-left:1.4rem}
+.tbl{overflow-x:auto;margin:0 0 1.4rem}
+article.post table{border-collapse:collapse;width:100%;font-size:.95rem;background:var(--surface)}
+article.post th,article.post td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+article.post thead th{background:var(--chip)}
+</style>
+</head>
+<body>
+<header class="band">
+  <nav aria-label="Main">
+    <div class="wrap">
+      <a class="mark" href="index.html" aria-label="Paolo Vizioli, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#F0BC42" stroke-width="1.6"/><text x="20" y="25.5" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="700" font-size="14" fill="#F0BC42" letter-spacing="1">PV</text></svg>
+        PAOLO VIZIOLI
+      </a>
+      <ul>
+        <li><a href="index.html#profile">Profile</a></li>
+        <li><a href="index.html#expertise">Expertise</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html" aria-current="page">Insights</a></li>
+        <li><a href="index.html#qualifications">Qualifications</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--gold)">Insights · Strategy · Part 1 of 7</p>
+      <h1>From run-off to relaunch: theory and practice in an insurance turnaround</h1>
+      <p>Part 1 of 7: Strategy</p>
+      <p class="byline">Paolo Vizioli · 21 November 2026</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section><div class="wrap">
+    <article class="post">
+<p><em>This series follows the acquisition and recapitalisation of a
+Danish non-life insurer in run-off by an international insurance group.
+Each part first sets out the established theory, then shows how that
+theory was applied in practice.</em></p>
+<h2 id="theory">1. Theory</h2>
+<h3 id="strategy-as-the-creation-of-economic-value-for-owners">1.1
+Strategy as the creation of economic value for owners</h3>
+<p>The purpose of strategy is to create economic value for the owners of
+a business. Value is created when the business earns a return on the
+owners’ capital that is higher than they could earn elsewhere for
+similar risk; that alternative return is their cost of capital. The
+surplus, sustained over time, is economic profit. Its present value is
+the value created for the owners.</p>
+<p>An acquisition creates value when the returns it generates exceed
+everything the owners commit: the purchase price and any capital
+invested afterwards. For an insurer, most of that capital is held to
+meet solvency requirements. The decisive measure is therefore the return
+on solvency capital compared with the owners’ cost of equity.</p>
+<h3
+id="the-strategic-management-process-analysis-formulation-and-implementation">1.2
+The strategic management process: analysis, formulation and
+implementation</h3>
+<p>Classic strategic management has three linked stages:</p>
+<ul>
+<li><strong>Analysis.</strong> Understanding the external environment
+(markets, competitors, regulation) and the internal position (resources,
+competences, performance).</li>
+<li><strong>Formulation.</strong> Generating strategic options,
+evaluating them, and choosing a direction with clear objectives, scope
+and the resources required.</li>
+<li><strong>Implementation.</strong> Turning the chosen strategy into
+structure, systems, people, processes and controls, then monitoring
+results and adjusting.</li>
+</ul>
+<p>The stages form a loop rather than a straight line. What is learned
+in implementation feeds back into analysis, and the strategy is refined
+through iteration.</p>
+<h3
+id="two-sources-of-profit-attractive-markets-and-competitive-advantage">1.3
+Two sources of profit: attractive markets and competitive advantage</h3>
+<p>Above-average profit has two sources:</p>
+<ul>
+<li><strong>Industry attractiveness.</strong> Some markets offer more
+profit potential than others. Porter’s five forces explain why: rivalry
+among competitors, the threat of new entrants, the bargaining power of
+buyers and of suppliers, and the threat of substitutes. Barriers to
+entry, such as licensing and capital requirements, protect the profit
+potential of firms already in a market.</li>
+<li><strong>Competitive advantage.</strong> Within any market, a firm
+outperforms its rivals in one of two ways. It can deliver comparable
+value at lower cost (cost leadership), or it can deliver value that
+customers will pay more for (differentiation). Either can be pursued
+across a broad market or within a focused segment.</li>
+</ul>
+<p>A sound strategy answers two questions: <em>where to compete</em> and
+<em>how to win</em>.</p>
+<h3 id="resources-and-competences">1.4 Resources and competences</h3>
+<p>The resource-based view looks inside the firm. Sustainable advantage
+comes from resources and capabilities that pass the VRIO test: they are
+valuable, rare, hard to imitate, and supported by an organisation able
+to exploit them. Two levels matter:</p>
+<ul>
+<li><strong>Threshold resources and competences</strong> are needed
+simply to take part in a market. In insurance, these are a licence,
+capital, and basic underwriting, claims and reporting capability.</li>
+<li><strong>Distinctive (core) competences</strong> set a firm apart and
+underpin its competitive advantage. Examples are specialist underwriting
+expertise, privileged distribution and superior claims handling.</li>
+</ul>
+<p>A strategy is credible when the resources and competences behind it
+support it.</p>
+<h3 id="swot-analysis">1.5 SWOT analysis</h3>
+<p>SWOT brings together the internal view (strengths and weaknesses) and
+the external view (opportunities and threats). Its value lies in
+matching the two, not in listing them. The TOWS matrix makes this
+matching systematic:</p>
+<ul>
+<li>use strengths to capture opportunities;</li>
+<li>use strengths to counter threats;</li>
+<li>address weaknesses in order to pursue opportunities;</li>
+<li>avoid positions where weaknesses meet threats.</li>
+</ul>
+<h2 id="experience">2. Experience</h2>
+<h3 id="creating-economic-value-for-owners">2.1 Creating economic value
+for owners</h3>
+<p>The acquisition gave the group a licensed EU insurer and a regulated
+underwriting platform. That brought three benefits:</p>
+<ul>
+<li>underwriting margin is retained within the group;</li>
+<li>the insurer complements the group’s existing businesses;</li>
+<li>it offers a route into the European market over time.</li>
+</ul>
+<p>The target came with an established authorisation, an existing
+relationship with its supervisor, and a legacy book that was largely
+reinsured.</p>
+<p>The final strategy was built around economic value for the owners.
+Premium volume, reinsurance and capital were sized together, so that the
+business uses its solvency capital efficiently and can grow returns as
+the new book matures.</p>
+<h3 id="analysis-formulation-and-implementation-in-practice">2.2
+Analysis, formulation and implementation in practice</h3>
+<p>The strategy was developed through several iterations of analysis and
+formulation. Each round of capital modelling, reserve review and market
+assessment refined the scope until the plan, the capital and the
+operating capability were fully aligned.</p>
+<p>The final strategy has four elements:</p>
+<ul>
+<li>a focused set of commercial lines in the home market;</li>
+<li>specialist distribution;</li>
+<li>a balanced reinsurance programme combining proportional cover with
+catastrophe protection;</li>
+<li>premium volume sized to the available capital.</li>
+</ul>
+<p>Implementation follows a clear sequence:</p>
+<ol type="1">
+<li>Put the governance, systems and team in place.</li>
+<li>Build an underwriting track record in the chosen segments.</li>
+<li>Consider extending the scope once the platform is proven.</li>
+</ol>
+<p>This is the analysis–formulation–implementation loop working as
+intended.</p>
+<h3 id="market-attractiveness-and-competitive-advantage">2.3 Market
+attractiveness and competitive advantage</h3>
+<p><em>Where to compete.</em> The home market is mature and
+concentrated, and established, well-capitalised domestic insurers lead
+it. In five-forces terms:</p>
+<ul>
+<li>rivalry is strongest in mainstream personal lines;</li>
+<li>intermediaries hold significant bargaining power;</li>
+<li>licensing and capital requirements are high barriers to entry.</li>
+</ul>
+<p>Acquiring an existing licence was an efficient way past the entry
+barrier. Within the market, the strategy targets specialist commercial
+segments, where dedicated intermediaries look for capacity and
+expertise.</p>
+<p><em>How to win.</em> The strategy is based on <strong>focused
+differentiation</strong>. It combines specialist underwriting in
+selected segments, distribution through partners with deep knowledge of
+those segments, and long-standing reinsurance relationships. It competes
+on expertise and service rather than on scale, which suits a focused new
+entrant.</p>
+<h3 id="resources-and-competences-1">2.4 Resources and competences</h3>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Resources and competences</th>
+<th>Development priorities</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Threshold</strong></td>
+<td>EU licence; capital commitment from the owners; reinsurance
+panel</td>
+<td>Local team; operating and reporting systems; governance of a
+regulated entity</td>
+</tr>
+<tr class="even">
+<td><strong>Distinctive</strong></td>
+<td>Specialist underwriting expertise; distribution relationships;
+reinsurance partnerships</td>
+<td>Underwriting track record in the target market; claims capability
+for the new book</td>
+</tr>
+</tbody>
+</table></div>
+<p>The group’s distinctive competences reach the insurer through
+intra-group arrangements: distribution agreements, delegated
+underwriting authorities and reinsurance participations. Under Solvency
+II these are outsourcing and related-party arrangements. They are
+therefore governed by:</p>
+<ul>
+<li>formal oversight;</li>
+<li>audit rights;</li>
+<li>terms set at arm’s length.</li>
+</ul>
+<p>The development priorities focus first on threshold competences.
+These form the base on which the distinctive advantages are used.</p>
+<h3 id="swot-analysis-1">2.5 SWOT analysis</h3>
+<div class="tbl"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Strengths</strong></th>
+<th><strong>Weaknesses</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>EU licence and established supervisory relationship</td>
+<td>Underwriting track record still to be built</td>
+</tr>
+<tr class="even">
+<td>Owners’ capital and reinsurance relationships</td>
+<td>Platform, systems and team in build-up</td>
+</tr>
+<tr class="odd">
+<td>Access to specialist distribution within the group</td>
+<td>Legacy run-off book to manage alongside new business</td>
+</tr>
+<tr class="even">
+<td>Legacy book largely reinsured</td>
+<td>Reliance on reinsurers and intra-group arrangements</td>
+</tr>
+<tr class="odd">
+<td><strong>Opportunities</strong></td>
+<td><strong>Threats</strong></td>
+</tr>
+<tr class="even">
+<td>Specialist commercial segments with unmet demand</td>
+<td>Well-capitalised incumbents</td>
+</tr>
+<tr class="odd">
+<td>Intermediaries seeking alternative capacity</td>
+<td>Catastrophe exposure in property lines</td>
+</tr>
+<tr class="even">
+<td>Future expansion through EU passporting</td>
+<td>Reinsurance capacity and pricing cycles</td>
+</tr>
+<tr class="odd">
+<td>Proportionality measures for smaller insurers under the Solvency II
+review</td>
+<td>Legacy reserve development; regulatory focus on intra-group
+arrangements</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read through the TOWS lens, the final strategy follows directly:</p>
+<ul>
+<li><strong>Strengths with opportunities.</strong> Use specialist
+distribution and reinsurance relationships to serve specialist
+commercial segments.</li>
+<li><strong>Weaknesses with opportunities.</strong> Start with a focused
+scope and expand as the track record and platform mature.</li>
+<li><strong>Strengths against threats.</strong> Use catastrophe
+reinsurance to protect the retained book.</li>
+<li><strong>Avoiding weaknesses meeting threats.</strong> Avoid direct
+competition with incumbents in mainstream lines while the platform is
+being established.</li>
+</ul>
+<h3 id="key-takeaways">2.6 Key takeaways</h3>
+<ol type="1">
+<li><strong>Anchor strategy in economic value for owners.</strong>
+Sizing premium, reinsurance and capital together is what turns a
+strategic rationale into a value case.</li>
+<li><strong>Treat strategy as iterative.</strong> Repeated rounds of
+analysis and formulation bring scope, capital and capability into
+line.</li>
+<li><strong>Choose where to compete as well as how to win.</strong> A
+licence opens the market; focused differentiation creates the profit
+potential.</li>
+<li><strong>Build on available competences, well governed.</strong>
+Group-level expertise creates value when intra-group arrangements
+deliver it with proper oversight.</li>
+<li><strong>Use SWOT to choose, not just to describe.</strong> The TOWS
+matrix turns analysis into a focused, credible strategy.</li>
+</ol>
+<p><em>Next, Part 2: Financial Planning. How a strategy becomes a
+capital requirement, and why one consistent set of assumptions should
+drive the projections, the balance sheet and the solvency
+calculation.</em></p>
+<h2 id="references">References</h2>
+<ul>
+<li>Barney, J. (1991). Firm resources and sustained competitive
+advantage. <em>Journal of Management</em>, 17(1).</li>
+<li>Grant, R. M. <em>Contemporary Strategy Analysis</em>. Wiley.</li>
+<li>Johnson, G., Whittington, R., Scholes, K., Angwin, D. and Regnér, P.
+<em>Exploring Strategy</em>. Pearson.</li>
+<li>Porter, M. E. (1980). <em>Competitive Strategy</em>. Free Press;
+(1985). <em>Competitive Advantage</em>. Free Press.</li>
+<li>Prahalad, C. K. and Hamel, G. (1990). The core competence of the
+corporation. <em>Harvard Business Review</em>.</li>
+<li>Directive 2009/138/EC (Solvency II), Articles 57–59 (qualifying
+holdings).</li>
+</ul>
+
+      <a class="back" href="insights.html">← All insights</a>
+    </article>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Paolo Vizioli</span><span>London, United Kingdom</span></div>
+</footer>
+</body>
+</html>
