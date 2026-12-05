@@ -75,6 +75,9 @@ h2{font-family:var(--display);font-weight:600;font-size:var(--step-2);margin:0 0
 .regimes-label{font-size:.85rem;color:var(--muted);margin:1.6rem 0 0}
 
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile .num{color:var(--gold-ink);margin-right:.45rem}
+@media (max-width:640px){.grid.two{grid-template-columns:1fr}}
 .tile{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--crimson);padding:1.1rem 1.15rem 1.2rem;min-width:0}
 .tile h3{font-family:var(--display);font-size:1.02rem;margin:0 0 .5rem;letter-spacing:.04em}
 .tile p{margin:0;font-size:.97rem;color:var(--muted)}
@@ -129,6 +132,7 @@ footer .wrap{padding-block:1.2rem;display:flex;justify-content:space-between;gap
       </a>
       <ul>
         <li><a href="#profile">Profile</a></li>
+        <li><a href="#perspective">Perspective</a></li>
         <li><a href="#expertise">Expertise</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="case-studies.html">Case studies</a></li>
@@ -167,6 +171,22 @@ footer .wrap{padding-block:1.2rem;display:flex;justify-content:space-between;gap
     <ul class="regimes" aria-label="Capital and reporting regimes">
       <li>Solvency II</li><li>Solvency UK</li><li>IFRS 17</li><li>BMA BSCR</li><li>AM Best BCAR</li><li>US RBC</li><li>Lloyd's SBF</li>
     </ul>
+  </div></section>
+
+  <section id="perspective"><div class="wrap">
+    <p class="eyebrow">Perspective</p>
+    <h2>Strategy, finance and value in the London Market</h2>
+    <p class="lead" style="margin:-.6rem 0 1.4rem">Actuarial numbers matter because of the decisions they support. These are the beliefs that shape how I look at a syndicate's strategy, its results and its value.</p>
+    <div class="grid two">
+      <article class="tile"><h3><span class="num">1</span>Underwrite for economic value</h3><p>A syndicate earns its keep only if its profit beats the cost of the capital behind it (Funds at Lloyd's), year after year, not just at the top of the cycle.</p></article>
+      <article class="tile"><h3><span class="num">2</span>Value is cash flow</h3><p>Value is the present value of free cash flow to members, or equivalently long-term economic profit: profit less a charge for the capital tied up. Premium growth, market share or one year's combined ratio are not value.</p></article>
+      <article class="tile"><h3><span class="num">3</span>Judge through the cycle</h3><p>A combined ratio flattered by reserve releases, a light catastrophe year or a hard market is not the run rate. The accident-year loss ratio and normalised results say more.</p></article>
+      <article class="tile"><h3><span class="num">4</span>Where to write</h3><p>A class is attractive when the expected loss ratio, after acquisition costs and expenses, leaves a margin above the cost of capital through the cycle. That changes with rates, terms and claims inflation.</p></article>
+      <article class="tile"><h3><span class="num">5</span>How to win</h3><p>A real edge in underwriting expertise, data, distribution, claims or expenses, which shows up in a loss ratio or expense ratio better than peers writing the same class mix.</p></article>
+      <article class="tile"><h3><span class="num">6</span>Discipline</h3><p>Hold the technical price, walk away when rate adequacy falls short, and shrink lines that no longer earn their capital. Every class competes for capital each year, and doing nothing is always an option.</p></article>
+      <article class="tile"><h3><span class="num">7</span>One chain of numbers</h3><p>Plan loss ratios, pricing, reserving and capital should rest on the same assumptions, above all claims inflation and loss development. Strategy is put into practice through directives, policies, procedures and systems.</p></article>
+      <article class="tile"><h3><span class="num">8</span>Decide, then learn</h3><p>Decide within risk appetite: avoid ruin first, then maximise value. Set expected loss ratios with a range, track actual against expected every quarter, and update assumptions in proportion to the evidence.</p></article>
+    </div>
   </div></section>
 
   <section id="expertise"><div class="wrap">
