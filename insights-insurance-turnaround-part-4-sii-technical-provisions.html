@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>From run-off to relaunch: Solvency II technical provisions (Part 4 of 7) – Paolo Vizioli</title>
+<meta name="description" content="Solvency II technical provisions in practice: market-consistent valuation, best estimate, premium and claims provisions, reinsurance recoverables and the risk margin, applied to relaunching a Danish non-life insurer from run-off.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="From run-off to relaunch: Solvency II technical provisions (Part 4 of 7) – Paolo Vizioli">
+<meta property="og:description" content="Solvency II technical provisions in practice: market-consistent valuation, best estimate, premium and claims provisions, reinsurance recoverables and the risk margin, applied to relaunching a Danish non-life insurer from run-off.">
+<meta property="og:url" content="https://paolovizioli.github.io/insights-insurance-turnaround-part-4-sii-technical-provisions.html">
+<meta property="og:image" content="https://paolovizioli.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* Layout: crimson masthead band with monogram, then one ivory reading column of short sections; experience as a dated timeline. */
+:root{
+  --crimson:#8E1F2F; --crimson-deep:#5E1220; --gold:#F0BC42; --gold-ink:#8A6418;
+  --bg:#FBF6EC; --surface:#FFFFFF; --fg:#2A1E1C; --muted:#6B5853; --line:#E6DACB;
+  --band:#8E1F2F; --band-fg:#FBF6EC; --chip:#F4EADB;
+  --display:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --step-0:1.0625rem; --step-1:1.25rem; --step-2:1.6rem; --step-3:clamp(2rem,6vw,3.1rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1A1112; --surface:#241718; --fg:#F3EADD; --muted:#BFAEA6; --line:#3A2829;
+  --band:#5E1220; --band-fg:#FBF6EC; --chip:#2E1D1F; --gold-ink:#F0BC42; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1A1112; --surface:#241718; --fg:#F3EADD; --muted:#BFAEA6; --line:#3A2829;
+  --band:#5E1220; --band-fg:#FBF6EC; --chip:#2E1D1F; --gold-ink:#F0BC42; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--step-0)/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.wrap{max-width:60rem;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+
+/* Masthead */
+.band{background:var(--band);color:var(--band-fg);border-bottom:4px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.9rem;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--display);font-weight:600;letter-spacing:.12em;font-size:.95rem}
+.mark svg{width:34px;height:34px;flex:none}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+nav ul a{text-decoration:none;opacity:.85}
+nav ul a:hover{opacity:1;color:var(--gold)}
+
+.hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:2.2rem;align-items:center;padding-block:2.6rem 3rem}
+.portrait{width:168px;height:168px;border-radius:50%;border:3px solid var(--gold);display:grid;place-items:center;background:var(--crimson-deep);overflow:hidden}
+.portrait span{font-family:var(--display);font-weight:700;font-size:3.6rem;color:var(--gold);letter-spacing:.04em}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-family:var(--display);font-weight:600;font-size:var(--step-3);line-height:1.1;margin:0 0 .35rem;letter-spacing:.04em;text-wrap:balance}
+.role{font-size:var(--step-1);margin:0 0 .9rem;color:var(--gold)}
+.creds{font-size:.95rem;letter-spacing:.04em;margin:0 0 1.4rem;opacity:.92}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.1rem;border-radius:3px;font-weight:600;text-decoration:none;font-size:.95rem;border:1px solid var(--gold);cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--gold);color:#2A1E1C}
+.btn.ghost{background:transparent;color:var(--band-fg)}
+.btn:hover{filter:brightness(1.08)}
+
+/* Sections */
+main section{padding-block:2.8rem;border-bottom:1px solid var(--line)}
+main section:last-child{border-bottom:0}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);font-weight:700;margin:0 0 .4rem}
+h2{font-family:var(--display);font-weight:600;font-size:var(--step-2);margin:0 0 1.2rem;letter-spacing:.03em;text-wrap:balance}
+.lead{max-width:65ch}
+.lead p{margin:0 0 1rem}
+
+.regimes{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;padding:0;list-style:none}
+.regimes li{background:var(--chip);border:1px solid var(--line);padding:.25rem .7rem;border-radius:2px;font-size:.88rem;font-weight:600}
+.regimes-label{font-size:.85rem;color:var(--muted);margin:1.6rem 0 0}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.tile{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--crimson);padding:1.1rem 1.15rem 1.2rem;min-width:0}
+.tile h3{font-family:var(--display);font-size:1.02rem;margin:0 0 .5rem;letter-spacing:.04em}
+.tile p{margin:0;font-size:.97rem;color:var(--muted)}
+
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.7rem 1.5rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--crimson)}
+.timeline li.now::before{background:var(--gold);border-color:var(--gold)}
+.when{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.timeline h3{font-size:1.08rem;margin:.1rem 0 .1rem;font-weight:700}
+.timeline .org{color:var(--gold-ink);font-weight:600}
+.timeline p{margin:.35rem 0 0;max-width:65ch;color:var(--fg)}
+.timeline ul{margin:.4rem 0 0;padding-left:1.1rem;max-width:65ch}
+.timeline ul li{padding:0 0 .25rem}
+.timeline ul li::before{display:none}
+
+.quals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem 2rem;list-style:none;margin:0;padding:0}
+.quals li{padding:.75rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;min-width:0}
+.quals b{font-weight:700}
+.quals .yr{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.quals small{display:block;color:var(--muted);font-size:.88rem}
+
+.contact-box{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem}
+.email{font-weight:700;font-size:var(--step-1);user-select:all;word-break:break-all}
+.copy{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.note{color:var(--muted);font-size:.95rem;margin:.9rem 0 0;max-width:65ch}
+
+footer{background:var(--band);color:var(--band-fg);font-size:.85rem}
+footer .wrap{padding-block:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;opacity:.9}
+
+@media (max-width:760px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quals{grid-template-columns:1fr}
+}
+@media (max-width:540px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.4rem;padding-block:2rem 2.4rem}
+  .portrait{width:120px;height:120px}
+  .portrait span{font-size:2.6rem}
+  .grid{grid-template-columns:1fr}
+  nav ul{gap:.8rem;font-size:.8rem}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* Case studies */
+.page-head .wrap{padding-block:2.2rem 2.6rem}
+.page-head h1{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,5vw,2.6rem);margin:0 0 .6rem;letter-spacing:.04em}
+.page-head p{margin:0;max-width:65ch;opacity:.92}
+.cases{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.2rem}
+.case{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--crimson);padding:1.3rem 1.4rem 1.2rem}
+.case-meta{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.85rem;color:var(--muted);margin:0 0 .3rem}
+.case-meta .org{color:var(--gold-ink);font-weight:700;letter-spacing:.02em}
+.case h2{font-family:var(--display);font-size:1.2rem;margin:0 0 1rem;letter-spacing:.03em}
+.case-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.case-body div{min-width:0}
+.case-body h3{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin:0 0 .35rem;font-weight:700}
+.case-body p{margin:0;font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:1rem 0 0;padding:0}
+.tags li{background:var(--chip);border:1px solid var(--line);font-size:.8rem;padding:.15rem .55rem;border-radius:2px}
+.note-line{color:var(--muted);font-size:.95rem;margin:1.6rem 0 0;max-width:65ch}
+@media (max-width:760px){.case-body{grid-template-columns:1fr;gap:.9rem}}
+
+/* Insights */
+.articles{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--crimson);padding:1.3rem 1.4rem 1.2rem}
+.card .meta{font-size:.85rem;color:var(--muted);margin:0 0 .3rem}
+.card h2{font-family:var(--display);font-size:1.2rem;margin:0 0 .6rem;letter-spacing:.03em}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{color:var(--crimson)}
+.card p{margin:0;max-width:65ch}
+.more{display:inline-block;margin-top:.8rem;font-weight:600;color:var(--gold-ink)}
+article.post{max-width:68ch}
+article.post h2{font-size:1.25rem;margin:2rem 0 .8rem}
+article.post p{margin:0 0 1rem}
+article.post ul{margin:0 0 1.2rem;padding-left:1.2rem}
+article.post li{margin:0 0 .45rem}
+.byline{font-size:.9rem;opacity:.9;margin:.4rem 0 0}
+.back{display:inline-block;margin-top:1.6rem;font-weight:600;color:var(--gold-ink)}
+article.post h3{font-size:1.05rem;margin:1.6rem 0 .6rem;font-weight:700;color:var(--gold-ink)}
+article.post ol{margin:0 0 1.2rem;padding-left:1.4rem}
+.tbl{overflow-x:auto;margin:0 0 1.4rem}
+article.post table{border-collapse:collapse;width:100%;font-size:.95rem;background:var(--surface)}
+article.post th,article.post td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+article.post thead th{background:var(--chip)}
+</style>
+</head>
+<body>
+<header class="band">
+  <nav aria-label="Main">
+    <div class="wrap">
+      <a class="mark" href="index.html" aria-label="Paolo Vizioli, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#F0BC42" stroke-width="1.6"/><text x="20" y="25.5" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="700" font-size="14" fill="#F0BC42" letter-spacing="1">PV</text></svg>
+        PAOLO VIZIOLI
+      </a>
+      <ul>
+        <li><a href="index.html#profile">Profile</a></li>
+        <li><a href="index.html#perspective">Perspective</a></li>
+        <li><a href="index.html#expertise">Expertise</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="insights.html" aria-current="page">Insights</a></li>
+        <li><a href="index.html#qualifications">Qualifications</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--gold)">Insights · Solvency II Technical Provisions · Part 4 of 7</p>
+      <h1>From run-off to relaunch: theory and practice in an insurance turnaround</h1>
+      <p>Part 4 of 7: Solvency II Technical Provisions</p>
+      <p class="byline">Paolo Vizioli · 29 December 2026</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section><div class="wrap">
+    <article class="post">
+<p><em>This series follows the acquisition and recapitalisation of a
+Danish non-life insurer in run-off by an international insurance group.
+Each part first sets out the established theory, then shows how that
+theory was applied in practice.</em></p>
+<h2 id="theory">1. Theory</h2>
+<h3 id="market-consistent-valuation">1.1 Market-consistent
+valuation</h3>
+<p>Solvency II values an insurer’s balance sheet on a market-consistent
+basis. Assets and liabilities are measured at the amount for which they
+could be exchanged or transferred between knowledgeable, willing parties
+at arm’s length. For insurance obligations there is rarely a market
+price. The Directive therefore sets out how to build one: technical
+provisions equal the <strong>best estimate</strong> plus a <strong>risk
+margin</strong>. Together they represent what another insurer would
+require to take over the obligations.</p>
+<p>Technical provisions are the largest liability on a non-life
+insurer’s Solvency II balance sheet. Own funds, the capital that covers
+the solvency capital requirement, are what remains after them. The
+valuation of technical provisions therefore feeds directly into the
+solvency ratio and into value for the owners.</p>
+<h3 id="the-best-estimate">1.2 The best estimate</h3>
+<p>The best estimate is the probability-weighted average of future cash
+flows, discounted at the relevant risk-free interest rate curve
+published by EIOPA. Four principles define it:</p>
+<ul>
+<li><strong>All cash flows.</strong> Claims, benefits, future premiums,
+and all expenses incurred in servicing the obligations: claims handling,
+administration, and investment management.</li>
+<li><strong>Within the contract boundary.</strong> Only obligations the
+insurer is already committed to are included. That covers business
+written and in force, and business bound but not yet incepted.</li>
+<li><strong>Realistic assumptions.</strong> No implicit prudence. The
+best estimate is neither deliberately high nor low.</li>
+<li><strong>Full range of outcomes.</strong> This includes an allowance
+for events not in data (ENIDs): low-frequency, high-severity outcomes
+that the historical record may not contain.</li>
+</ul>
+<h3 id="premium-provision-claims-provision-and-reinsurance">1.3 Premium
+provision, claims provision and reinsurance</h3>
+<p>For non-life business, the best estimate has two parts, calculated
+separately:</p>
+<ul>
+<li><strong>Claims provision.</strong> Future cash flows for claims that
+have already occurred, reported or not, together with the expenses of
+settling them.</li>
+<li><strong>Premium provision.</strong> Future cash flows for the
+unexpired part of policies in force and for business bound but not yet
+incepted, net of the premiums still to be received.</li>
+</ul>
+<p>Reinsurance recoverables are calculated separately, as an asset, on a
+basis consistent with the gross best estimate. They are adjusted for the
+expected loss from the reinsurer defaulting. Obligations are grouped
+into homogeneous risk groups and mapped to the Solvency II lines of
+business. That mapping also drives the solvency capital requirement.</p>
+<h3 id="the-risk-margin">1.4 The risk margin</h3>
+<p>The risk margin is the additional amount a transferee would need,
+above the best estimate, to take on the obligations. It is calculated
+with the cost-of-capital method:</p>
+<ul>
+<li>project the solvency capital requirement for the non-hedgeable risks
+over the run-off of the obligations;</li>
+<li>apply a cost-of-capital rate to each future year’s requirement;</li>
+<li>discount the results at the risk-free rate.</li>
+</ul>
+<p>The Solvency II review reduces the cost-of-capital rate from 6% to
+4.75%, applicable from 30 January 2027. It also introduces a factor that
+tapers the projected capital requirements over time. Because projecting
+every future requirement in full is demanding, EIOPA guidance sets out a
+hierarchy of simplifications. A common one projects future requirements
+in proportion to the run-off of the best estimate.</p>
+<h3 id="proportionality-data-and-governance">1.5 Proportionality, data
+and governance</h3>
+<p>Solvency II allows simplified methods where they are proportionate to
+the nature, scale and complexity of the risks, provided the resulting
+error is not material. Data must be appropriate, complete and accurate.
+The actuarial function coordinates the calculation of technical
+provisions. It validates the methods, assumptions and data, compares the
+best estimate with experience, and reports its conclusions to the
+board.</p>
+<p>A clear bridge from the accounting reserves to technical provisions
+helps all users of the figures. It typically shows:</p>
+<ul>
+<li>removing any prudence;</li>
+<li>replacing unearned premium with the premium provision;</li>
+<li>deducting deferred acquisition costs;</li>
+<li>including future premiums and all expenses;</li>
+<li>discounting;</li>
+<li>adding the risk margin.</li>
+</ul>
+<h2 id="experience">2. Experience</h2>
+<h3 id="technical-provisions-as-the-link-to-solvency">2.1 Technical
+provisions as the link to solvency</h3>
+<p>Technical provisions connect the reserving in Part 3 with the capital
+assessment in Parts 5 to 7. They were calculated at the valuation date
+and then projected over the whole planning horizon. The financial plan
+therefore shows own funds, and with them the solvency ratio, for every
+future year as well as at the outset.</p>
+<h3 id="from-accounting-reserves-to-best-estimate">2.2 From accounting
+reserves to best estimate</h3>
+<p>The best estimate was built from the reserving best estimates through
+a structured bridge. Danish statutory accounts already measure
+provisions at present value with a risk margin, so the bridge was short
+and easy to explain. The main steps are:</p>
+<ul>
+<li><strong>Claims provision.</strong> Taken from the reserving best
+estimate for each line, for both the legacy book and the new business.
+Prudence is removed, an allowance for events not in data is added, and
+the result is discounted at the risk-free curve.</li>
+<li><strong>Premium provision.</strong> Calculated from the unexpired
+cover on business in force and on business bound but not yet incepted,
+using the expected loss ratios for each line. Premiums still to be
+received are netted off.</li>
+<li><strong>Expenses.</strong> All future expenses of servicing the
+obligations are included. That covers the cost of handling new-business
+claims and the cost of administering the legacy run-off.</li>
+</ul>
+<h3 id="reinsurance-recoverables-and-segmentation">2.3 Reinsurance
+recoverables and segmentation</h3>
+<p>Reinsurance recoverables were calculated separately for the
+proportional and catastrophe programmes, and for the legacy reinsurance.
+They mirror the gross best estimate, and an adjustment is made for the
+expected default of the reinsurers. This matters particularly where
+reinsurance covers a large share of the obligations, as it does for the
+legacy book.</p>
+<p>Obligations were mapped to the Solvency II lines of business. The
+long-tailed legacy lines were placed in the segments that match their
+nature. That mapping carries through consistently into the premium and
+reserve risk calculations of the solvency capital requirement.</p>
+<h3 id="risk-margin">2.4 Risk margin</h3>
+<p>The risk margin uses the cost-of-capital method with a recognised
+EIOPA simplification. The future solvency capital requirement for
+non-hedgeable risks is projected in line with the run-off of the net
+best estimate. The calculation reflects the Solvency II review: the
+reduced cost-of-capital rate and the tapering factor apply from the date
+they take effect. Projected years are therefore valued on the rules that
+will apply in those years.</p>
+<h3 id="proportionality-and-governance">2.5 Proportionality and
+governance</h3>
+<p>The approach is proportionate to a focused, heavily reinsured
+non-life insurer. The structure is simple and transparent, and each
+assumption is documented and traceable to the reserving work. Several
+controls support the figures:</p>
+<ul>
+<li><strong>Projection checks.</strong> Every projected year was checked
+for consistency, so that the premium provision, the reserves and the
+risk margin develop smoothly as the business grows and the legacy book
+runs off.</li>
+<li><strong>Actuarial function.</strong> It validates the methods, data
+and assumptions and compares the best estimate with emerging
+experience.</li>
+<li><strong>Reconciliation.</strong> The bridge to the accounting
+reserves is reconciled at each valuation.</li>
+</ul>
+<h3 id="key-takeaways">2.6 Key takeaways</h3>
+<ol type="1">
+<li><strong>Treat technical provisions as the bridge from reserving to
+capital.</strong> Their valuation drives own funds and therefore the
+solvency ratio and value for the owners.</li>
+<li><strong>Include every cash flow.</strong> Future premiums, all
+expenses and an allowance for events not in data are part of the best
+estimate, alongside claims.</li>
+<li><strong>Value reinsurance separately and realistically.</strong>
+Recoverables mirror the gross best estimate and allow for counterparty
+default, which matters most where reinsurance is significant.</li>
+<li><strong>Keep pace with regulation.</strong> The Solvency II review
+changes the risk margin from 2027, and projected years should reflect
+the rules that will then apply.</li>
+<li><strong>Build a clear, governed bridge.</strong> A documented
+reconciliation from accounting reserves to technical provisions,
+validated by the actuarial function, makes the figures credible to
+boards and supervisors.</li>
+</ol>
+<p><em>Next, Part 5: Solvency II SCR. How the standard formula turns the
+risk profile into a capital requirement.</em></p>
+<h2 id="references">References</h2>
+<ul>
+<li>Directive 2009/138/EC (Solvency II), Articles 75–86 (valuation of
+assets and liabilities; technical provisions) and Article 48 (actuarial
+function), as amended by Directive (EU) 2025/2.</li>
+<li>Commission Delegated Regulation (EU) 2015/35, Articles 17–61
+(technical provisions), as amended.</li>
+<li>EIOPA, <em>Guidelines on the valuation of technical provisions</em>
+(EIOPA-BoS-14/166).</li>
+<li>Wüthrich, M. V., Bühlmann, H. and Furrer, H. <em>Market-Consistent
+Actuarial Valuation</em>. Springer.</li>
+</ul>
+
+      <a class="back" href="insights.html">← All insights</a>
+    </article>
+  </div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Paolo Vizioli</span><span>London, United Kingdom</span></div>
+</footer>
+</body>
+</html>
